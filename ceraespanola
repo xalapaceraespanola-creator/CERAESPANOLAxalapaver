@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CERA ESPAÑOLA – Tienda en línea</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Raleway:wght@300&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Raleway', sans-serif;
+      background-color: #fff8f4;
+      margin: 0;
+      color: #333;
+    }
+
+    header {
+      background-color: #fff0e5;
+      text-align: center;
+      padding: 60px 20px 30px;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 48px;
+      margin: 0;
+      color: #a15d3d;
+    }
+
+    header p {
+      font-size: 20px;
+      margin: 10px 0 0;
+      color: #5e3c2f;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      color: #a15d3d;
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .productos {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+    }
+
+    .producto {
+      background-color: #fff;
+      border: 1px solid #eee;
+      border-radius: 8px;
+      padding: 15px;
+      width: 300px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+
+    .producto img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+    }
+
+    .producto h3 {
+      font-size: 20px;
+      margin: 15px 0 5px;
+    }
+
+    .producto p {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .producto .precio {
+      font-weight: bold;
+      color: #a15d3d;
+      margin-bottom: 10px;
+    }
+
+    .botones-pedido {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .producto a {
+      display: inline-block;
+      background-color: #a15d3d;
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 15px;
+    }
+
+    .producto a:hover {
+      background-color: #8a4a30;
+    }
+
+    .contacto, footer {
+      text-align: center;
+      background-color: #fff0e5;
+      padding: 40px 20px;
+    }
+
+    footer {
+      font-size: 14px;
+      color: #777;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 36px; }
+      .producto { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>CERA ESPAÑOLA</h1>
+    <p>El arte de la depilación</p>
+  </header>
+
+  <section>
+    <h2>Nuestros Productos</h2>
+    <div class="productos">
+
+      <!-- Producto 1 -->
+      <div class="producto">
+        <img src="https://via.placeholder.com/300x200?text=Cera+Natural" alt="Cera Natural">
+        <h3>Cera Natural</h3>
+        <p>Ideal para piel sensible, con ingredientes orgánicos.</p>
+        <div class="precio">$399 MXN</div>
+        <div class="botones-pedido">
+          <a href="https://wa.me/5212283824094?text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20Cera%20Natural%20por%20$250%20MXN%20y%20pagar%20por%20transferencia." target="_blank">Pedir por WhatsApp</a>
+          <a href="mailto:contacto@ceraespanola.com?subject=Pedido%20Cera%20Natural&body=Hola,%20quiero%20hacer%20un%20pedido%20de%20Cera%20Natural%20por%20$250%20MXN%20y%20pagar%20por%20transferencia.">Pedir por Correo</a>
+        </div>
+      </div>
+
+      <!-- Producto 2 -->
+      <div class="producto">
+        <img src="https://via.placeholder.com/300x200?text=Cera+Chocolate" alt="Cera de Chocolate">
+        <h3>Cera de Chocolate</h3>
+        <p>Suaviza la piel con aroma delicioso.</p>
+        <div class="precio">$399 MXN</div>
+        <div class="botones-pedido">
+          <a href="https://wa.me/5212283824094?text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20Cera%20de%20Chocolate%20por%20$280%20MXN%20y%20pagar%20por%20transferencia." target="_blank">Pedir por WhatsApp</a>
+          <a href="mailto:contacto@ceraespanola.com?subject=Pedido%20Cera%20de%20Chocolate&body=Hola,%20quiero%20hacer%20un%20pedido%20de%20Cera%20de%20Chocolate%20por%20$280%20MXN%20y%20pagar%20por%20transferencia.">Pedir por Correo</a>
+        </div>
+      </div>
+
+      <!-- Agrega más productos aquí copiando y cambiando los datos -->
+
+    </div>
+  </section>
+
+  <div class="contacto">
+    <h2>Formas de Pago</h2>
+    <p>Aceptamos pagos por transferencia bancaria.</p>
+    <p>Recibirás los datos al confirmar tu pedido por WhatsApp o correo.</p>
+    <p>Envíos disponibles. ¡Consulta disponibilidad y tiempos!</p>
+  </div>
+
+  <footer>
+    © 2025 CERA ESPAÑOLA. Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>
